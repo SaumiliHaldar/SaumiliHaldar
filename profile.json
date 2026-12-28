@@ -1,0 +1,60 @@
+{
+  "user": "SaumiliHaldar",
+  "name": "SAUMILI",
+  "full_name": "Saumili Haldar",
+  "place": "Kolkata, India",
+  "role": "Software engineer at RS Consultancy",
+  "focus": "Python backends, React frontends, real-time data",
+  "projects": [
+    {
+      "name": "Railyn",
+      "about": "Train booking: payments, waitlists, QR tickets",
+      "tools": "FastAPI + React",
+      "live": "https://railyn.vercel.app",
+      "code": "https://github.com/SaumiliHaldar/Railyn"
+    },
+    {
+      "name": "Lysn",
+      "about": "Turns PDFs into audio chapters and quizzes",
+      "tools": "FastAPI + Next.js",
+      "live": "https://lysn.vercel.app",
+      "code": "https://github.com/SaumiliHaldar/Lysn"
+    },
+    {
+      "name": "NexGenie",
+      "about": "Course and coding chatbot for an LMS",
+      "tools": "FastAPI + FAISS",
+      "live": "https://nexgenie.vercel.app",
+      "code": "https://github.com/SaumiliHaldar/NexGenie"
+    },
+    {
+      "name": "DevTrackr",
+      "about": "GitHub activity dashboards with AI summaries",
+      "tools": "FastAPI + React",
+      "live": "https://devtrackrr.vercel.app",
+      "code": "https://github.com/SaumiliHaldar/DevTrackr"
+    }
+  ],
+  "experience": [
+    [
+      "Software engineer, RS Consultancy",
+      "MQTT data exchange across 15+ client sites",
+      "Apr 2025 - now"
+    ],
+    [
+      "Python developer intern, Winstreet Infotech",
+      "Django e-commerce features, built with clients",
+      "Oct 2024 - Apr 2025"
+    ],
+    [
+      "B.Tech, computer science",
+      "Now learning machine learning",
+      "2025"
+    ]
+  ],
+  "links": {
+    "Portfolio": "https://saumilihaldar.in",
+    "LinkedIn": "https://www.linkedin.com/in/saumili-haldar-0804s2003",
+    "Email": "mailto:haldar.saumili843@gmail.com"
+  }
+}

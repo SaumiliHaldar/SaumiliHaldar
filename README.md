@@ -1,113 +1,25 @@
-<h1 align="center">
-  Hey there! 👋 I'm <span style="color:#007acc;">Saumili Haldar</span>
-</h1>
-<h3 align="center">
-  🚀 Python Developer | Frontend Developer | Machine Learning Enthusiast
-</h3>
+<!-- Built by build.py. Edit profile.json instead of this file. -->
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="cards/hero-dark.svg"><img src="cards/hero-light.svg" width="100%" alt="Saumili Haldar. Software engineer at RS Consultancy. Python backends, React frontends, real-time data."></picture></p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SaumiliHaldar&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+<a href="https://saumilihaldar.in"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/portfolio-dark.svg"><img src="cards/portfolio-light.svg" width="32%" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/saumili-haldar-0804s2003"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/linkedin-dark.svg"><img src="cards/linkedin-light.svg" width="32%" alt="LinkedIn"></picture></a>
+<a href="mailto:haldar.saumili843@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/email-dark.svg"><img src="cards/email-light.svg" width="32%" alt="Email"></picture></a>
 </p>
 
----
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="cards/experience-dark.svg"><img src="cards/experience-light.svg" width="100%" alt="Experience: Software engineer, RS Consultancy (Apr 2025 - now); Python developer intern, Winstreet Infotech (Oct 2024 - Apr 2025); B.Tech, computer science (2025)"></picture></p>
 
-### 🌟 About Me
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/work-dark.svg"><img src="cards/work-light.svg" width="100%" alt="Selected work"></picture>
+<a href="https://railyn.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/railyn-dark.svg"><img src="cards/railyn-light.svg" width="100%" alt="Railyn: Train booking: payments, waitlists, QR tickets"></picture></a>
+<a href="https://lysn.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/lysn-dark.svg"><img src="cards/lysn-light.svg" width="100%" alt="Lysn: Turns PDFs into audio chapters and quizzes"></picture></a>
+<a href="https://nexgenie.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/nexgenie-dark.svg"><img src="cards/nexgenie-light.svg" width="100%" alt="NexGenie: Course and coding chatbot for an LMS"></picture></a>
+<a href="https://devtrackrr.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/devtrackr-dark.svg"><img src="cards/devtrackr-light.svg" width="100%" alt="DevTrackr: GitHub activity dashboards with AI summaries"></picture></a>
+</p>
 
-💼 Software Developer specializing in Python, Django, FastAPI, Machine Learning, and REST APIs  
-🔭 Currently developing NexGenie – an AI-powered assistant for the LearnNexus Portal  
-🎯 Focused on delivering clean, scalable, and maintainable solutions  
-🤝 Passionate about problem-solving and contributing to impactful open-source projects
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-dark.svg"><img src="cards/stack-light.svg" width="100%" alt="Stack: Python, Java, TypeScript, JavaScript, React, Next.js, Tailwind, Electron, FastAPI, Django, MQTT, Swagger, Postgres, MySQL, MongoDB, Redis, Dialogflow, Hugging Face, Git, GitHub, CI/CD, Postman, Vercel, Render"></picture></p>
 
----
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="cards/activity-dark.svg"><img src="cards/activity-light.svg" width="100%" alt="632 GitHub contributions in the last year"></picture></p>
 
-### 🚀 Tech Stack
-
-<div align="center">
-
-#### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nextjs,tailwind,vite" />
-<br>
-
-#### Backend
-<img src="https://skillicons.dev/icons?i=fastapi,django" />
-<br>
-
-#### Languages
-<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript" />
-<br>
-
-#### Databases
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite" />
-<br>
-
-#### Tools & DevOps
-<img src="https://skillicons.dev/icons?i=github,git,vscode,postman" />
-<br>
-
-</div>
-
----
-
-### 🧩 Featured Project
-
-#### 🔹 **NexGenie** – AI-powered virtual assistant for the LearnNexus Portal, offering real-time coding help, multilingual support, and personalized course recommendations.
-
-> **🔗 Live Demo:** [nexgenie.vercel.app](https://nexgenie.vercel.app) 
-
-**Key Features:**
-- 💬 Multilingual coding assistance
-- 🎯 Personalized course recommendations
-- ⚡ Real-time interactive support
-
-<div align="center">
-  <a href="https://nexgenie.vercel.app" target="_blank"></a>
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SaumiliHaldar&theme=nightowl" width="50%" />
-  <br><br>
-  
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SaumiliHaldar&theme=nightowl&utcOffset=5" width="50%" />
-  <br><br>
-  
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SaumiliHaldar&theme=nightowl" width="50%" />
-
-</div>
-
-<div align="center">
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SaumiliHaldar&theme=nightowl&hide_border=true" width="50%" alt="GitHub Streak" />
-
-</div>
-
-
----
-
-### 🌐 Connect with Me
-
-<div align="center">
-  <a href="https://github.com/SaumiliHaldar" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/saumili-haldar-0804s2003" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://saumilihaldar.in" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="mailto:haldar.saumili843@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
-
----
-
----
-
-### 🧠 Fun Fact
-> I design solutions that turn complex workflows into simple, actionable insights — blending technology with thoughtful design.
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="cards/languages-dark.svg"><img src="cards/languages-light.svg" width="100%" alt="Public repos by main language"></picture></p>

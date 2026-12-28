@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 44" role="img" aria-label="Email"><style>text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.pop{animation:pop .5s cubic-bezier(.2,1.5,.4,1) both;transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{opacity:0;transform:scale(0)}}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}@keyframes up{0%{opacity:0;transform:translateY(10px)}}
+.glow{animation:glow 6s ease-in-out infinite}@keyframes glow{0%,16%,100%{stroke:#D1D9E0}8%{stroke:#1A7F37}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.fx{display:none}}</style><rect class="glow" style="animation-delay:5.33s" x="1" y="1" width="210" height="42" rx="8" fill="none" stroke="#D1D9E0" stroke-width="1.5"/><text x="106" y="27" font-size="14.5" fill="#1F2328" font-weight="700" text-anchor="middle">Email</text></svg>
